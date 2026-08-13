@@ -1,0 +1,7 @@
+# Tested with Python 3.10 or newer.
+numpy>=1.23,<2.0
+networkx>=2.8,<4.0
+tqdm>=4.64,<5.0
+# Install the PyTorch build appropriate for the operating system and CUDA version:
+# https://pytorch.org/get-started/locally/
+torch>=2.0,<3.0

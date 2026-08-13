@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training outputs and checkpoints
+outputs/
+logs/
+*.pth
+*.pt
+
+# Precomputed, dataset-specific caches
+data/**/state_actions_space.pkl
+data/**/dirchlet_alphas.pkl
+
+# Private clinical data
+private_clinical_data/
+data/4次就诊/
+data/8次就诊/
+data/12次就诊/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
